@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Positioning Demo</title>
+    <style>
+        body {
+            margin: 0;
+            height: 200vh;
+            /* allow scrolling */
+            font-family: sans-serif;
+        }
+
+        .container {
+            position: relative;
+            background: #f0f0f0;
+            padding: 20px;
+            height: 400px;
+            margin-bottom: 50px;
+        }
+
+        .box {
+            width: 120px;
+            height: 80px;
+            background: #4da6ff;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            border-radius: 6px;
+        }
+
+        .static {
+            position: static;
+        }
+
+        .relative {
+            position: relative;
+            top: 20px;
+            left: 20px;
+        }
+
+        .absolute {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+        }
+
+        .fixed {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+        }
+
+        .sticky {
+            position: sticky;
+            top: 0;
+            background: #ff6666;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2 class="sticky">Sticky Header</h2>
+
+    <div class="container">
+        <div class="box static">Static</div>
+        <div class="box relative">Relative</div>
+        <div class="box absolute">Absolute</div>
+        <div class="box fixed">Fixed</div>
+    </div>
+
+    <p style="padding:20px;">Scroll down to see how sticky and fixed elements behave.</p>
+
+</body>
+
+</html>
